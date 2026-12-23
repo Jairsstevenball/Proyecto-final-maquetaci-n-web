@@ -11,6 +11,10 @@ window.PORTFOLIO_CONFIG = {
     // Correo de contacto, p. ej. "nombre@correo.com"  → PENDIENTE
     email: "ballesterosamayaj@gmail.com",
 
+    // WhatsApp con indicativo del país, solo números, p. ej. "573001234567".
+    // Vacío: el contacto es por correo.
+    whatsapp: "",
+
     // URL completa de LinkedIn, p. ej. "https://www.linkedin.com/in/tu-usuario" → PENDIENTE
     linkedin: "https://www.linkedin.com/in/jair-steven-ballesteros-amaya-76a493310",
 
@@ -33,13 +37,21 @@ window.PORTFOLIO_CONFIG = {
             demo: "",   // PENDIENTE: enlace de descarga, tienda o demo
             repo: ""    // PENDIENTE: repositorio público de LifeOS
         },
+        lifefinance: {
+            demo: "",   // PENDIENTE: enlace de descarga o demo
+            repo: ""    // PENDIENTE
+        },
+        lifefitness: {
+            demo: "",   // PENDIENTE
+            repo: ""    // PENDIENTE
+        },
         pediamotion: {
             demo: "",   // PENDIENTE
             repo: ""    // PENDIENTE
         },
         proagro: {
             demo: "",   // PENDIENTE: APK, video o demo
-            repo: ""    // PENDIENTE
+            repo: "https://github.com/Jairsstevenball/proagro"
         },
         portafolio: {
             // Si activas GitHub Pages, sería:
@@ -58,6 +70,22 @@ window.PORTFOLIO_CONFIG = {
                 { src: "assets/projects/lifeos-inicio.webp", alt: "Inicio de LifeOS con el resumen del día, accesos rápidos y hábitos" },
                 { src: "assets/projects/lifeos-gym.webp", alt: "Módulo Gym con la rutina del día y sus ejercicios" },
                 { src: "assets/projects/lifeos-estudios.webp", alt: "Módulo Estudios con materias y su avance" }
+            ]
+        },
+        lifefinance: {
+            title: "Life Finance",
+            shots: [
+                { src: "assets/projects/life-finance-inicio.webp", alt: "Resumen del mes con flujo de caja y gastos por categoría" },
+                { src: "assets/projects/life-finance-movimientos.webp", alt: "Libro diario de movimientos" },
+                { src: "assets/projects/life-finance-presupuesto.webp", alt: "Presupuesto comparado con lo gastado" }
+            ]
+        },
+        lifefitness: {
+            title: "Life Fitness",
+            shots: [
+                { src: "assets/projects/life-fitness-cuerpo.webp", alt: "Peso, IMC y composición corporal" },
+                { src: "assets/projects/life-fitness-nutricion.webp", alt: "Calorías, macronutrientes y comidas del día" },
+                { src: "assets/projects/life-fitness-rango.webp", alt: "Rango de fuerza general y por grupo muscular" }
             ]
         },
         pediamotion: {

@@ -34,6 +34,9 @@
 
         if (key === "email") {
             value = "mailto:" + value;
+        } else if (key === "whatsapp") {
+            value = "https://wa.me/" + value.replace(/\D/g, "") +
+                "?text=" + encodeURIComponent("Hola, Jair. Vi tu portafolio y quiero una página para mi negocio.");
         } else if (/^www\./i.test(value) || /^[a-z0-9-]+\.[a-z]{2,}\//i.test(value)) {
             // Enlace externo escrito sin https:// (p. ej. "www.linkedin.com/...")
             value = "https://" + value;
